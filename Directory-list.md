@@ -403,6 +403,7 @@ A comprehensive curated list of **484** places for submitting your startup or we
 | **StartupBlink** | [Link](https://www.startupblink.com/) | Directory or Submission platform | Medium | ⭐ Recommended |
 | **Startuplist Africa** | [Link](https://startuplist.africa) | Directory or Submission platform | Medium | ⭐ Recommended |
 | **Startups Gallery** | [Link](https://startups.gallery/) | Directory or Submission platform | Medium | ⭐ Recommended |
+| **StartupsMap** | [Link](https://startupsmap.co.in/add-startup) | Directory or Submission platform | Medium | Maybe |
 | **State of Tech** | [Link](https://stateoftech.net/advertise?submit-an-app-for-review) | Directory or Submission platform | Medium | Maybe |
 | **Steemit** | [Link](https://steemit.com) | High DA backlink and submission platform. | High | Maybe |
 | **Strikingly** | [Link](https://strikingly.com) | High DA backlink and submission platform. | High | Maybe |
